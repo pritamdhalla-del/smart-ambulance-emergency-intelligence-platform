@@ -60,14 +60,7 @@ Full Windows installer packaging should be added in Phase 2 with signing, releas
 
 ## Screenshots
 
-Place screenshots in `screenshots/`.
-
-Suggested captures:
-
-- Main ambulance command dashboard
-- Live vitals panel
-- Emergency AI workflow panel
-- Hospital notification panel
+![Smart Ambulance MVP dashboard](screenshots/dashboard-mvp.png)
 
 ## Environment
 
