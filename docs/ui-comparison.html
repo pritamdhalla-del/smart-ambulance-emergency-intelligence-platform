@@ -1,0 +1,153 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>UI Feature Comparison</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #05080b;
+        color: #e9fbff;
+        font-family: Segoe UI, Arial, sans-serif;
+      }
+      .wrap {
+        width: 1280px;
+        min-height: 720px;
+        padding: 28px;
+        background:
+          radial-gradient(circle at 20% 10%, rgba(61, 132, 255, 0.18), transparent 28%),
+          radial-gradient(circle at 82% 18%, rgba(53, 242, 180, 0.12), transparent 25%),
+          linear-gradient(135deg, #05080b, #0a1118);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 30px;
+        letter-spacing: 0;
+      }
+      .subtitle {
+        color: #93a9b3;
+        margin-bottom: 24px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+      .card {
+        border: 1px solid rgba(122, 246, 220, 0.18);
+        background: rgba(11, 18, 24, 0.92);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .head {
+        padding: 16px;
+        border-bottom: 1px solid rgba(122, 246, 220, 0.14);
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .head strong {
+        font-size: 19px;
+      }
+      .tag {
+        color: #35f2b4;
+        font-size: 12px;
+        text-transform: uppercase;
+      }
+      .shot {
+        height: 286px;
+        background: #080d12;
+        display: grid;
+        place-items: center;
+        border-bottom: 1px solid rgba(122, 246, 220, 0.14);
+      }
+      .shot img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .fallback {
+        padding: 24px;
+        text-align: center;
+        color: #92a8b1;
+      }
+      ul {
+        margin: 0;
+        padding: 16px 20px 20px 34px;
+        line-height: 1.55;
+      }
+      li {
+        margin-bottom: 7px;
+      }
+      .status {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        margin-top: 18px;
+      }
+      .status div {
+        padding: 14px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.035);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .status strong {
+        display: block;
+        margin-bottom: 4px;
+        color: #42d7ff;
+      }
+      .status span {
+        color: #b6cbd2;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Original IRIS vs Smart Ambulance MVP</h1>
+      <div class="subtitle">Feature-level UI comparison after Phase 1 transformation.</div>
+      <section class="grid">
+        <article class="card">
+          <div class="head">
+            <strong>Original IRIS AI</strong>
+            <span class="tag">Recovered source</span>
+          </div>
+          <div class="shot">
+            <div class="fallback">
+              Static browser preview does not render the original Electron bundle.<br />
+              Original UI depended on Electron IPC/runtime and microphone permissions.
+            </div>
+          </div>
+          <ul>
+            <li>Voice-first AI assistant and command center.</li>
+            <li>Microphone streaming and realtime audio code present.</li>
+            <li>Open/close installed apps and desktop automation handlers.</li>
+            <li>Filesystem, notes, gallery, Gmail, ADB, widgets, memory, vault.</li>
+            <li>Generic productivity/AI dashboard, not ambulance-specific.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="head">
+            <strong>Smart Ambulance MVP</strong>
+            <span class="tag">Current UI</span>
+          </div>
+          <div class="shot">
+            <img src="../screenshots/new-ambulance-ui.png" alt="Smart Ambulance MVP dashboard" />
+          </div>
+          <ul>
+            <li>Ambulance command dashboard with active emergency cards.</li>
+            <li>Live simulated vitals with waveform-style telemetry.</li>
+            <li>Emergency AI workflows for chest pain, trauma, stroke, sepsis, arrest.</li>
+            <li>Hospital handoff summaries and notification placeholders.</li>
+            <li>Mock GPS, nearest hospital, ETA, and offline session storage.</li>
+          </ul>
+        </article>
+      </section>
+      <section class="status">
+        <div><strong>Still In Backend</strong><span>Voice/system-control IPC handlers and automation logic remain in Electron main.</span></div>
+        <div><strong>Not In New UI Yet</strong><span>Voice mic button, speech session controls, original generic command-center screens.</span></div>
+        <div><strong>Next Best Step</strong><span>Add ambulance-safe voice command panel that reuses existing IPC handlers with allowlists.</span></div>
+      </section>
+    </main>
+  </body>
+</html>
