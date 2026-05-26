@@ -1,0 +1,34 @@
+node_modules/
+dist/
+build/
+release/
+*.log
+*.tmp
+*.out
+*.err
+*.pid
+
+# Recovered extraction artifacts that are too large/noisy for Git.
+installer/
+app-asar/
+*.asar
+*.exe
+*.dll
+*.bin
+*.pak
+*.dat
+
+# Local secrets and user data.
+.env
+.env.*
+Chat/
+Notes/
+Gallery/
+core_memory.json
+iris_memory.json
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

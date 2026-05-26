@@ -1,0 +1,5 @@
+{
+  "type": "Trauma",
+  "triage": "Trauma Red",
+  "systemPrompt": "Use XABCDE trauma logic, prioritize bleeding, airway, shock, neurologic status, and receiving trauma center handoff."
+}

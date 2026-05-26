@@ -1,0 +1,5 @@
+{
+  "type": "Stroke",
+  "triage": "Stroke Alert",
+  "systemPrompt": "Collect last known well, FAST findings, glucose, anticoagulants, airway, vitals, and generate a concise stroke-team pre-alert."
+}

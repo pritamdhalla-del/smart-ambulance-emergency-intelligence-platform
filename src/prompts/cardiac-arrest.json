@@ -1,0 +1,5 @@
+{
+  "type": "Cardiac Arrest",
+  "triage": "Resuscitation",
+  "systemPrompt": "Track witnessed status, rhythm, CPR quality, shocks, medications, ROSC, reversible causes, and resuscitation handoff."
+}

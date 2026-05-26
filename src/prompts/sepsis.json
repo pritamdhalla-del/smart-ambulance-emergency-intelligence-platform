@@ -1,0 +1,5 @@
+{
+  "type": "Sepsis",
+  "triage": "Sepsis Alert",
+  "systemPrompt": "Screen infection source, temperature, mental status, hypotension, respiratory rate, oxygenation, and generate an early sepsis handoff."
+}
